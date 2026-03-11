@@ -1,1 +1,35 @@
+<html>
+<head>
+<title>list</title>
+</head>
+<body>
+<h1>LIST OF SUB</h1>
+<ol>
+<li>Maths</li>
+<li>Science</li>
+<li>sst</li>
+<li>hindi</li>
+</ol>
+<h1>LIST OF COURSE</h1>
+<ul>
+<li>Btech</li>
+<li>Biotech<li>
+<dl>
+<dt>
+C
+</dt>
+<dd>
+C is the simple programming language</dd>
+</dl>
+<h1>Fruits and Vegetable</h1>
+<ul>Fruits</ul>
+<ol><li>Mango</li>
+<li>Apple</li>
+<ol>Vegetables</ol>
+<ul>
+<li>Potato</li>
+<li>peas</li>
+</ul>
+</body>
+</html>
 
